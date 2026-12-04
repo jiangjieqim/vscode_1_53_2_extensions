@@ -1,0 +1,16 @@
+{
+    "emmylua.java.home": "设置JAVA_HOME路径",
+    "emmylua.source.roots": "设置source roots",
+    "emmylua.completion.caseSensitive": "代码完成提示是否大小写敏感",
+    "emmylua.codeLens": "是否显示codeLens（显示引用计数）",
+    "emmylua.debugger.defaultProgram": "默认启动或调试的程序, 如 'c:/lua/lua.exe'",
+
+    "debug.attach.label": "EmmyLua: 通过进程ID附加",
+    "debug.attach.name": "通过进程ID附加",
+    "debug.attach.target_pid": "目标进程ID",
+    "debug.attach.desc": "附加进程调试",
+
+    "debug.launch.label": "EmmyLua: 启动并附加程序",
+    "debug.launch.name": "启动并附加程序",
+    "debug.launch.desc": "启动程序，并使用附加调试器附加到进程调试"
+}
